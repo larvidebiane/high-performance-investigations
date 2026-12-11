@@ -1,0 +1,46 @@
+# macOS system files
+.DS_Store
+
+# JetBrains / CLion IDE files
+.idea/
+
+# CMake & Ninja build directories
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+Testing/
+
+# Compiled object files & libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Compiled executables (extensionless binaries)
+a.out
+codingame/join_point
+codingame/find_network_endpoint
+codingame/1_temperatures
+codingame/2_valid_brackets
+codingame/3_fair_share_gift
+codingame/4_binary_search_target
+codingame/5_run_length_encoding
+codingame/6_performance_refactoring
+codingame/perf
+codingame/work
+test/test
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
